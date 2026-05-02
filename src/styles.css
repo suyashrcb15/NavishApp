@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FONT */
+body {
+    font-family: Inter, ui-sans-serif, system-ui;
+}
+
+/* LIGHT MODE BACKGROUND */
+.light-mode {
+    background: linear-gradient(135deg, #dfe9f3, #f8fbff, #ece9f7);
+}
+
+/* DARK MODE BACKGROUND */
+.dark-mode {
+    background: linear-gradient(135deg, #0f0f0f, #1b1b1b, #2a2a2a);
+    color: white;
+}
+
+/* GLASS CONTAINER */
+.glass-container {
+    backdrop-filter: blur(30px);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* DARK MODE GLASS */
+.dark-mode .glass-container {
+    background: rgba(20, 20, 20, 0.4) !important;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* FLOATING CIRCLES */
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(40px);
+    z-index: 0;
+}
+
+.top-left {
+    width: 180px;
+    height: 180px;
+    background: rgba(80, 130, 255, 0.4);
+    top: -40px;
+    left: -40px;
+}
+
+.bottom-right {
+    width: 240px;
+    height: 240px;
+    background: rgba(180, 90, 255, 0.35);
+    bottom: -40px;
+    right: -20px;
+}
+
+/* TITLE TEXT */
+.title-text {
+    background: linear-gradient(90deg, #0036ff, #7a00ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* BOXES */
+.box {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(25px);
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid rgba(200, 200, 200, 0.3);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+}
+
+.dark-mode .box {
+    background: rgba(0, 0, 0, 0.25);
+    color: white;
+}
+
+.box-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.box-content {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 15px;
+    min-height: 150px;
+    border-radius: 15px;
+}
+
+.dark-mode .box-content {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* BUTTON STYLES */
+.btn-primary {
+    background: #005dff;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background: #0047d4;
+    transform: scale(1.03);
+}
+
+.btn-secondary {
+    background: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+}
+
+.dark-mode .btn-secondary {
+    background: #333;
+    color: white;
+}
+
+/* SELECT */
+.select-lang {
+    padding: 8px 12px;
+    border-radius: 10px;
+}
